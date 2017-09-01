@@ -1,11 +1,10 @@
 Welcome to the optimisme wiki!
 
-# OPTMISME
-OPTIMIsation Stochastique en imagerie MultispectralE,
+# OPTIMIsation Stochastique en imagerie MultispectralE,
 Image-J plugin
 
-1 Introduction
-1.1 Historical development
+## 1 Introduction
+### 1.1 Historical development
 The scientific project was at first a french project for young researchers financed by the
 Gdr ISIS in 2013. It then continued and extended with the financial support of CNRS
 within the project Imag’In in 2015-2016 under the name OPTIMISME for OPTIMIsation
