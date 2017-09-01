@@ -1,7 +1,7 @@
 Welcome to the optimisme wiki!
 
 # OPTIMIsation Stochastique en imagerie MultispectralE,
-Image-J plugin
+
 
 ## 1 Introduction
 ### 1.1 Historical development
