@@ -34,4 +34,4 @@ blurred by a known PSF.
 ### 1.4 ImageJ
 ImageJ is an image processing software dedicated to multidimensional scientific images.
 ImageJ can be easily extended adding plugins and scripts. ImageJ web site:
-* imageJ homepage 2• [imageJ home page](http://imagej.net/Welcome)
+* imageJ homepage• [imageJ home page](http://imagej.net/Welcome)
