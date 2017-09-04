@@ -132,25 +132,25 @@ The java class of algorithm Majorization/Minimization in ImageJ plugin, and othe
 dependencies
 ```
 . /ImageJ/plugins/OPTIMISME/
-│     org.jar
-│     fftj.jar
+│--   org.jar
+│--   fftj.jar
 └───  doc/
-│   │ index.html
-│   │  ...
-│    optimisme_.java
+│   │-- index.html
+│   │--  ...
+│--  optimisme_.java
 └──  data
-│   │ image_synth.tiff
-│   │ psf_synth.tiff
-│   │ psf_synth_subsampled.tiff
+│   │-- image_synth.tiff
+│   │-- psf_synth.tiff
+│   │-- psf_synth_subsampled.tiff
 └──  optimisme
-│   │  MM.java
-│   │  PSFPreparator.java
-│   │  MMCal.java
+│   │--  MM.java
+│   │--  PSFPreparator.java
+│   │--  MMCal.java
 └──  test
-│   │  AllTests.java
-│   │  MMCalTest.java
-│   │  MMTest.m
-│   │  PSFPreparatorTest.m
+│   │--  AllTests.java
+│   │--  MMCalTest.java
+│   │--  MMTest.m
+│   │--  PSFPreparatorTest.m
 ```
 ## 3.2 Test Coverage
 Tests files are in the test folder. The coverage by Emma leads to :
