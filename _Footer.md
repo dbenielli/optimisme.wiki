@@ -1,7 +1,7 @@
-| * Caroline CHAUX MOULIN| ![amu](https://www.univ-amu.fr/sites/www.univ-amu.fr/themes/webkilt/logo.png)|
-| * Sandrine ANTHOINE| |
-| * Dominique BENIELLI| |
-
+ * Caroline CHAUX MOULIN
+ * Sandrine ANTHOINE
+ * Dominique BENIELLI
+![amu](https://www.univ-amu.fr/sites/www.univ-amu.fr/themes/webkilt/logo.png)
 ***
 I2M Laboratoire de Mathématique de Marseille
 Labex Archimede
