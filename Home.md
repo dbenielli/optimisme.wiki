@@ -89,7 +89,7 @@ In the window of OPTIMISME Plugin, the Input parameters have default values, tha
 can be modified by the user.
 
 
-![input](https://github.com/dbenielli/optimisme/blob/master/plugginI.png)
+![input](https://github.com/dbenielli/optimisme/blob/master/images/plugginI.png)
 *  NbIt: number of iteration of the algorithm that are performed.
 *  regul: regularization coefficient for XY coordinate (space)
 *  T: smoothing parameter for the XY regularization term
