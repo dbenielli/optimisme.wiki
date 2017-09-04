@@ -156,7 +156,8 @@ MMTest.m
 PSFPreparatorTest.m
 ## 3.2 Test Coverage
 Tests files are in the test folder. The coverage by Emma leads to :
-![coverage](file:///home/dominique/projets/image_j/ImageJ/plugins/OPTIMISME/images/coverage.png)
+![coverage1](https://github.com/dbenielli/optimisme/blob/master/images/coverage1.png)
+![coverage](https://github.com/dbenielli/optimisme/blob/master/images/coverage.png)
 ## 3.3 Tests
 source files
 stark1_840
