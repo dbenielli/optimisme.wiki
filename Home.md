@@ -130,35 +130,26 @@ the same resolution using the File>Save as menu.
 ## 3.1 The java class
 The java class of algorithm Majorization/Minimization in ImageJ plugin, and other
 dependencies
-/ImageJ/plugins/OPTIMISME/
-org/
-ejlm/
-alg/
-data/
-factory/
-interfaces/
-ops/
-6simple/
-UtilEjml.class
-...
-fftj.jar
-doc/
-index.html
-...
-optimisme_.java
-data
-image_synth.tiff
-psf_synth.tiff
-psf_synth_subsampled.tiff
-optimisme
-MM.java
-PSFPreparator.java
-MMCal.java
-test
-AllTests.java
-MMCalTest.java
-MMTest.m
-PSFPreparatorTest.m
+* /ImageJ/plugins/OPTIMISME/
+** org.jar
+** fftj.jar
+** doc/
+*** index.html
+*** ...
+** optimisme_.java
+** data
+*** image_synth.tiff
+*** psf_synth.tiff
+*** psf_synth_subsampled.tiff
+** optimisme
+*** MM.java
+*** PSFPreparator.java
+*** MMCal.java
+** test
+*** AllTests.java
+*** MMCalTest.java
+*** MMTest.m
+*** PSFPreparatorTest.m
 ## 3.2 Test Coverage
 Tests files are in the test folder. The coverage by Emma leads to :
 ![coverage1](https://github.com/dbenielli/optimisme/blob/master/images/coverage1.png)
