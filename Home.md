@@ -151,7 +151,7 @@ dependencies
     │--  MMCalTest.java
     │--  MMTest.m
     │--  PSFPreparatorTest.m
-    │--  ```
+```
 ## 3.2 Test Coverage
 Tests files are in the test folder. The coverage by Emma leads to :
 ![coverage1](https://github.com/dbenielli/optimisme/blob/master/images/coverage1.png)
