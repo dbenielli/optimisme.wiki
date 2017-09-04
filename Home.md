@@ -135,23 +135,23 @@ dependencies
 │--   org.jar
 │--   fftj.jar
 └───  doc/
-│   │-- index.html
-│   │--  ...
+    │-- index.html
+    │--  ...
 │--  optimisme_.java
 └──  data
-│   │-- image_synth.tiff
-│   │-- psf_synth.tiff
-│   │-- psf_synth_subsampled.tiff
+    │-- image_synth.tiff
+    │-- psf_synth.tiff
+    │-- psf_synth_subsampled.tiff
 └──  optimisme
-│   │--  MM.java
-│   │--  PSFPreparator.java
-│   │--  MMCal.java
+    │--  MM.java
+    │--  PSFPreparator.java
+    │--  MMCal.java
 └──  test
-│   │--  AllTests.java
-│   │--  MMCalTest.java
-│   │--  MMTest.m
-│   │--  PSFPreparatorTest.m
-```
+    │--  AllTests.java
+    │--  MMCalTest.java
+    │--  MMTest.m
+    │--  PSFPreparatorTest.m
+    │--  ```
 ## 3.2 Test Coverage
 Tests files are in the test folder. The coverage by Emma leads to :
 ![coverage1](https://github.com/dbenielli/optimisme/blob/master/images/coverage1.png)
