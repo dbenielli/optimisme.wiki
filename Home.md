@@ -132,9 +132,9 @@ The java class of algorithm Majorization/Minimization in ImageJ plugin, and othe
 dependencies
 ```
 . /ImageJ/plugins/OPTIMISME/
-│--   org.jar
-│--   fftj.jar
-└───  doc/
+│--  org.jar
+│--  fftj.jar
+└─── doc/
     │-- index.html
     │--  ...
 │--  optimisme_.java
