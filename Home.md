@@ -1,7 +1,7 @@
 Welcome to the optimisme wiki!
 
 ![logo](https://github.com/dbenielli/optimisme/blob/master/images/logo_labex.jpeg)
-![amu](https://www.univ-amu.fr/sites/www.univ-amu.fr/themes/webkilt/logo.png)
+
 ***
  OPTIMIsation Stochastique en imagerie MultispectralE,
 
