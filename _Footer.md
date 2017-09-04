@@ -1,6 +1,6 @@
-|* Caroline CHAUX MOULIN| ![amu](https://www.univ-amu.fr/sites/www.univ-amu.fr/themes/webkilt/logo.png)|
-|* Sandrine ANTHOINE| |
-|* Dominique BENIELLI| |
+| * Caroline CHAUX MOULIN| ![amu](https://www.univ-amu.fr/sites/www.univ-amu.fr/themes/webkilt/logo.png)|
+| * Sandrine ANTHOINE| |
+| * Dominique BENIELLI| |
 
 ***
 I2M Laboratoire de Mathématique de Marseille
