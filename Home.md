@@ -163,11 +163,12 @@ Tests files are in the test folder. The coverage by Emma leads to :
 ![coverage1](https://github.com/dbenielli/optimisme/blob/master/images/coverage1.png)
 ![coverage](https://github.com/dbenielli/optimisme/blob/master/images/coverage.png)
 ## 3.3 Tests
-source files                file size              %CPU    %MEM       %TIME
-stark1_840*2              342 (512*512*261)        100      61       763 -stop
-stark1_450*2              225 (512*512*172)        100      61       763 -stop
-stark1_840* psf_synth     167 (512*512*128)        100      7.4       22:20
-stark1_840* psf_synth     167 (512*512*128         324      81         3:00
+|source files       |           file size        |      %CPU  |  %MEM    |   %TIME |
+|----------------------|-------------------------|------------|----------|---------|
+|stark1_840*2       |         342 (512*512*261)   |       100  |      61    |     763 -stop
+|stark1_450*2       |         225 (512*512*172)   |       100   |     61    |     763 -stop
+|stark1_840* psf_synth  |     167 (512*512*128)  |        100   |     7.4   |      22:20
+|stark1_840* psf_synth   |    167 (512*512*128   |        324  |      81    |       3:00
 
 
 
