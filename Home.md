@@ -146,11 +146,11 @@ dependencies
     │--  MM.java
     │--  PSFPreparator.java
     │--  MMCal.java
-└──  test
-    │--  AllTests.java
-    │--  MMCalTest.java
-    │--  MMTest.m
-    │--  PSFPreparatorTest.m
+    └──  test
+        │--  AllTests.java
+        │--  MMCalTest.java
+        │--  MMTest.m
+        │--  PSFPreparatorTest.m
 ```
 ## 3.2 Test Coverage
 Tests files are in the test folder. The coverage by Emma leads to :
