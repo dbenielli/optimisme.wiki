@@ -1,4 +1,4 @@
- * Caroline CHAUX MOULIN
+ * Caroline CHAUX
  * Sandrine ANTHOINE
  * Dominique BENIELLI
 ***
